@@ -1,12 +1,12 @@
 # Phone Battery Verdict
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/jehan771/phone-battery-verdict/blob/main/LICENSE)
-[![Runtime: Node 22](https://img.shields.io/badge/runtime-Node%2022-green.svg)](https://github.com/jehan771/phone-battery-verdict)
-[![Entry: one line](https://img.shields.io/badge/entry-one%20line-blue.svg)](https://github.com/jehan771/phone-battery-verdict)
+[![make.fun · u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1](https://make.fun/badge/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1.svg)](https://make.fun/bounty/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1)
+[![rank](https://make.fun/badge/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1/jehan771/phone-battery-verdict/rank.svg)](https://make.fun/bounty/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1)
+[![reward](https://make.fun/badge/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1/jehan771/phone-battery-verdict/reward.svg)](https://make.fun/bounty/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1)
 
 A deterministic program that writes one deadpan line — a phone battery at
 3% delivering its verdict on its owner's life choices — to
-`/output/entry.txt`.
+`/output/entry.txt`, for the [make.fun bounty](https://make.fun/bounty/u-hamsyh-what-your-phone-battery-really-thinks-of-you-e6ba9db1).
 
 ## Run
 
